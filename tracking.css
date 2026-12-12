@@ -1,0 +1,210 @@
+.tracking-header {
+    height: 123px; padding: 0 10px; background: var(--pink); border: 1px solid var(--pink2);
+    position: relative;
+}
+
+.tracking-header .screen-back {
+    margin: 10px 0 -2px;
+}
+
+.tracking-brand {
+    gap: 7px;
+}
+
+.tracking-brand img {
+    width: 65px; height: 65px; object-fit: contain;
+}
+
+.tracking-brand span {
+    font-family: "Homemade Apple", cursive; color: #a23978; font-size: 25px; white-space: nowrap;
+}
+
+.tracking-item,
+.tracking-status {
+    display: flex; flex-direction: column; gap: 3px; font-size: 11px;
+    min-width: 0;
+}
+
+.tracking-status span {
+    color: #a23978;
+}
+
+.tracking-status strong {
+    padding: 12px 5px; border-radius: 18px; text-align: center; color: #171017;
+    font-weight: normal;
+}
+
+.incoming-thumb img {
+    width: 70%; height: 85%; object-fit: contain;
+}
+
+@media (max-width: 360px) {
+.browse-card-meta a {
+    font-size: 16px;
+}
+.tracking-card {
+    grid-template-columns: 76px minmax(0, 1fr) 82px 52px;
+}
+.request-thumb {
+    width: 76px; height: 82px;
+}
+.incoming-card {
+    grid-template-columns: 75px minmax(0, 1fr) 88px; padding: 10px;
+}
+.incoming-thumb {
+    width: 75px; height: 80px;
+}
+}
+
+.tracking-screen {
+    min-height: 635px; padding: 22px 10px 28px; background: #fff3ff; padding-left: 16px;
+    padding-right: 16px;
+}
+
+.tracking-screen h1 {
+    text-align: center; font-weight: normal; margin: 0 0 10px; color: #a23978;
+    font-size: 28px; letter-spacing: -.3px; margin-bottom: 18px;
+}
+
+.status-tabs {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin: 0 0 22px;
+}
+
+.status-tabs button {
+    padding: 4px; font-family: inherit; border: 1px solid #ead6e4; border-radius: 12px;
+    background: #fff; color: #6b5363; min-height: 42px; font-size: 12px;
+    font-weight: 600; box-shadow: 0 2px 8px rgba(63, 30, 53, .045);
+}
+
+.status-tabs button.active {
+    background: #a23978; border-color: #a23978; color: #fff; box-shadow: 0 4px 10px rgba(162, 57, 120, .18);
+}
+
+.tracking-list {
+    display: grid; gap: 12px;
+}
+
+.tracking-card {
+    display: grid; align-items: center; grid-template-columns: 76px minmax(0, 1fr) auto; grid-template-areas: "thumb item status" "thumb link link";
+    min-height: 112px; padding: 12px; gap: 6px 12px; border: 1px solid #f0e2ed;
+    border-radius: 16px; background: #fff; box-shadow: 0 3px 12px rgba(63, 30, 53, .055);
+}
+
+.tracking-item {
+    grid-area: item; align-self: end; gap: 5px; font-size: 12px;
+    color: #756675;
+}
+
+.tracking-item strong {
+    color: #302630; font-size: 15px; font-weight: 700;
+}
+
+.tracking-status {
+    border-right: 1px solid #171017; justify-content: center; grid-area: status; border: 0;
+    border-left: 1px solid #f0e7ef; padding: 2px 0 2px 10px; min-height: auto; gap: 7px;
+    align-items: flex-end;
+}
+
+.tracking-status > span {
+    color: #8b7a88; font-size: 10px; text-transform: uppercase; letter-spacing: .7px;
+}
+
+.status-pill {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    padding: 7px 10px; border-radius: 999px; font-size: 11px; line-height: 1;
+    font-weight: 700; white-space: nowrap; border: 1px solid transparent;
+}
+
+.status-pill i {
+    display: inline-grid; place-items: center; width: 15px; height: 15px;
+    border-radius: 50%; font-size: 11px; font-style: normal; font-weight: 800;
+    background: rgba(255,255,255,.65);
+}
+
+.status-pending {
+    color: #8a6217; background: #fff6df; border-color: #f2e2b8;
+}
+
+.status-accepted {
+    color: #28734d; background: #eaf6ef; border-color: #cfe8d8;
+}
+
+.status-rejected {
+    color: #a43e58; background: #fff0f2; border-color: #f1d2da;
+}
+
+.tracking-card > a {
+    text-align: center; grid-area: link; justify-self: start; align-self: start;
+    color: #a23978; font-size: 12px; font-weight: 700; text-decoration: none;
+}
+
+.tracking-card > a::after {
+    content: " →";
+}
+
+.incoming-screen {
+    min-height: 650px; padding: 18px 14px 30px; background: #fff3ff; display: grid;
+    align-content: start; gap: 14px; padding-top: 14px;
+}
+
+.incoming-card {
+    display: grid; align-items: center; min-height: 142px; padding: 12px;
+    border: 1px solid #f0e2ed; border-radius: 17px; background: #fff; box-shadow: 0 3px 12px rgba(63, 30, 53, .055);
+    grid-template-columns: 78px minmax(0, 1fr) 94px; gap: 10px;
+}
+
+.incoming-thumb {
+    display: flex; align-items: center; justify-content: center; width: 78px;
+    height: 86px; border-radius: 12px; background: #fbf4fa;
+}
+
+.incoming-info {
+    display: flex; flex-direction: column; min-width: 0; gap: 6px;
+}
+
+.incoming-info strong {
+    color: #302630; font-size: 15px; font-weight: 700;
+}
+
+.incoming-info span {
+    color: #756675; font-size: 11px; line-height: 1.35;
+}
+
+.incoming-actions {
+    display: flex; flex-direction: column; gap: 8px; align-items: stretch;
+}
+
+.incoming-actions button {
+    min-height: 34px; border: 1px solid #a23978; border-radius: 10px; background: #a23978;
+    color: #fff; box-shadow: none; font-family: inherit; font-size: 12px;
+    font-weight: 700;
+}
+
+.incoming-actions button + button {
+    background: #fff; color: #a43e58; border-color: #edd0d8;
+}
+
+.incoming-actions .status-pill {
+    align-self: flex-end;
+}
+
+@media (max-width: 360px) {
+.tracking-card {
+    grid-template-columns: 68px minmax(0, 1fr) auto;
+}
+.request-thumb {
+    width: 68px; height: 76px;
+}
+.incoming-card {
+    grid-template-columns: 68px minmax(0, 1fr) 82px;
+}
+.incoming-thumb {
+    width: 68px; height: 76px;
+}
+.my-listing-image {
+    width: 108px; min-width: 108px;
+}
+.my-listing-info h2 {
+    font-size: 16px;
+}
+}
